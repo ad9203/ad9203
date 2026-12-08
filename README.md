@@ -1,6 +1,6 @@
 # Hi, I'm Aditya Prakash Nathan 👋
 
-**Full-Stack & Backend Engineer** | Java, Spring Boot, MERN & Next.js | GATE '25 Qualified  
+**Full-Stack & Backend Engineer** | Java, Spring Boot, MERN, Generative AI | GATE '25 Qualified  
 
 I'm a Computer Science graduate passionate about building scalable, user-friendly web applications and solving real-world problems through technology.
 I have hands-on experience with the MERN stack and frontend development, and I'm currently expanding my backend expertise with Java, Spring Boot, and SQL.
