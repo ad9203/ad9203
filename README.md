@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Aditya Prakash Nathan 👋
 
-<!--
-**ad9203/ad9203** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack & Backend Engineer** | Java, Spring Boot, MERN & Next.js | GATE '25 Qualified  
 
-Here are some ideas to get you started:
+I'm a Computer Science graduate passionate about building scalable, user-friendly web applications and solving real-world problems through technology.
+I have hands-on experience with the MERN stack and frontend development, and I'm currently expanding my backend expertise with Java, Spring Boot, and SQL.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 **Currently building:** Full-stack SaaS and AI-powered web applications.
+- 🌱 **Currently focusing on:** Backend development with Java, Spring Boot and microservices architecture.
+- 🏆 **Milestone:** Qualified **GATE 2025** in Computer Science & Information Technology.
+- 📫 **Looking for:** Full-time SDE / Backend / Full-Stack opportunities.
+
+---
+
+### 🛠️ Tech Stack
+
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | Java, JavaScript (ES6+), Python, SQL |
+| **Backend** | Spring Boot, Node.js, Express.js, REST APIs |
+| **Frontend** | React.js, Tailwind CSS, HTML5, CSS3 |
+| **Databases** | PostgreSQL, MySQL, MongoDB |
+| **Tools & DevOps** | Git, GitHub, Postman |
+
+---
+
+
+### 🤝 Let's Connect
+
+Open to Software Development Engineering (SDE) opportunities and collaborative projects. I welcome the opportunity to connect and collaborate.
+Make the closing more professionalUse a polite networking invitation
